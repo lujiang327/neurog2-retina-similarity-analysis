@@ -1,0 +1,44 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.venv/
+venv/
+env/
+.conda/
+
+# Large single-cell input/intermediate data
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.csv.gz
+*.barcodes.tsv
+*.features.tsv
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Generated analysis outputs
+results/figures/*
+results/tables/*
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+
+# Notebook execution artifacts
+notebooks/.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/

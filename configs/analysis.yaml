@@ -1,0 +1,28 @@
+paths:
+  neurog2_h5ad: annotated_clustered_ddanalysed_doubletScores_0.5_neurog2.h5ad
+  wt_h5ad: WT_annotated.h5ad
+  wt_raw_10x_h5: GSM5600681_WT_raw_feature_bc_matrix.h5
+  figures_dir: results/figures
+  tables_dir: results/tables
+  processed_dir: data/processed
+
+qc:
+  min_genes_by_counts: 800
+  max_genes_by_counts: 8000
+  min_total_counts: 1200
+  max_total_counts: 30000
+  max_pct_counts_mt: 25
+  doublet_score_threshold: 0.8
+
+preprocessing:
+  target_sum: 10000
+  n_top_genes: 2000
+  hvg_flavor: seurat
+  max_scale_value: 10
+  n_pcs: 50
+  random_state: 0
+
+exclude_similarity_genes:
+  - GFP
+  - mScarlet3
+  - Neurog2
