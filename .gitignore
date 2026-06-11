@@ -33,6 +33,7 @@ data/processed/*
 # Generated analysis outputs
 results/figures/*
 results/tables/*
+results/marker_review*/
 !results/figures/.gitkeep
 !results/tables/.gitkeep
 
@@ -42,3 +43,4 @@ notebooks/.ipynb_checkpoints/
 # Logs
 *.log
 logs/
+cache/

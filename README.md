@@ -6,8 +6,8 @@ This project compares Neurog2-9SA regenerated retinal neurons with wild-type ret
 
 Expected local input files:
 
-- `annotated_clustered_ddanalysed_doubletScores_0.5_neurog2.h5ad`
-- `WT_annotated.h5ad`
+- `new_files/reclustered_refined_doubletsRemoved_threshold0.8_clustered_ddanalysed_doubletScores_0.5_neurog2.h5ad`
+- `new_files/WT_annotated.h5ad`
 - `GSM5600681_WT_raw_feature_bc_matrix.h5`
 
 Large data files are intentionally ignored by git. Keep raw inputs in the project root or move/copy them into `data/raw/` for analysis.

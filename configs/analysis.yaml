@@ -1,6 +1,6 @@
 paths:
-  neurog2_h5ad: annotated_clustered_ddanalysed_doubletScores_0.5_neurog2.h5ad
-  wt_h5ad: WT_annotated.h5ad
+  neurog2_h5ad: new_files/reclustered_refined_doubletsRemoved_threshold0.8_clustered_ddanalysed_doubletScores_0.5_neurog2.h5ad
+  wt_h5ad: new_files/WT_annotated.h5ad
   wt_raw_10x_h5: GSM5600681_WT_raw_feature_bc_matrix.h5
   figures_dir: results/figures
   tables_dir: results/tables
