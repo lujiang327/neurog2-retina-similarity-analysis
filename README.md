@@ -14,7 +14,20 @@ Large data files are intentionally ignored by git. Keep raw inputs in the projec
 
 ## Environment
 
-The first-pass environment follows the versions used in the zebrafish retina similarity project:
+The dedicated project conda environment is stored locally under `.conda/`:
+
+```bash
+mamba env create -p .conda/envs/neurog2-retina -f environment.yml
+mamba activate "$PWD/.conda/envs/neurog2-retina"
+```
+
+Or run a command without activating:
+
+```bash
+mamba run -p .conda/envs/neurog2-retina python scripts/check_candidate_against_figure.py
+```
+
+The first-pass pip requirements follow the versions used in the zebrafish retina similarity project:
 
 ```bash
 python -m venv .venv

@@ -1,0 +1,4 @@
+sample,reference_final_count,candidate_count,delta,candidate_vs_reference_final_pct
+control_2mo,8818,9701,883,110.0
+Neurog2_9SA_5weeks,20691,27732,7041,134.0
+Neurog2_9SA_2mo,10255,11486,1231,112.0
